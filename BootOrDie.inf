@@ -1,0 +1,51 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = BootOrDie
+  FILE_GUID = 221c8ab7-1254-4a2d-bded-287122fa21e7
+  MODULE_TYPE = UEFI_APPLICATION
+  VERSION_STRING = 1.0
+  ENTRY_POINT = uefi_main
+
+[Sources]
+  platform/uefi_main.c
+  platform/session.c
+  platform/graphics.c
+  platform/input.c
+  platform/timer.c
+  platform/boot.c
+  engine/renderer.c
+  engine/font.c
+  engine/math.c
+  game/map.c
+  game/collision.c
+  game/ray.c
+  game/levels.c
+  game/game.c
+  game/player.c
+  game/doors.c
+  game/weapons.c
+  game/enemies.c
+  game/boss.c
+  game/projectiles.c
+  game/pickups.c
+  view/render.c
+  view/intro.c
+  view/walls.c
+  view/sprites.c
+  view/hud.c
+  view/menus.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiLib
+  UefiBootServicesTableLib
+  MemoryAllocationLib
+  BaseLib
+  DevicePathLib
+
+[Protocols]
+  gEfiGraphicsOutputProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
