@@ -1,0 +1,16 @@
+#ifndef BOD_ART_H
+#define BOD_ART_H
+
+enum texture_id { WALL_1_TEXTURE, WALL_2_TEXTURE, DOOR_TEXTURE };
+
+enum sprite_id {
+    MEDIUM_SPRITE,
+    WEAK_SPRITE,
+    BOSS_SPRITE,
+    HEALTH_SPRITE,
+    AMMO_SPRITE,
+    PROJECTILE_SPRITE,
+    BOSS_PROJECTILE_SPRITE
+};
+
+#endif

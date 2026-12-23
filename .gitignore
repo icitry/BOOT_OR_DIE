@@ -1,0 +1,16 @@
+.deps/
+Build/
+/generated/
+dist/
+run/
+__pycache__/
+*.pyc
+*.o
+*.exe
+*.efi
+*.fd
+*.img
+*.iso
+*.vdi
+*.qcow2
+*.log
